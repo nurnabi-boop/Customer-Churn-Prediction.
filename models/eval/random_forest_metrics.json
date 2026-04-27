@@ -1,0 +1,7 @@
+{
+  "roc_auc": 0.9873,
+  "avg_precision": 0.9884,
+  "f1_churn": 0.951,
+  "precision_churn": 0.9324,
+  "recall_churn": 0.9704
+}
